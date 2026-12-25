@@ -37,7 +37,7 @@ grid-template-areas:
 .sidebtn{
   display: block;
   background-color: black;
-  height: 60px;
+  height: 50px;
   width: 100%;
   border: solid 1px white;
   text-align: center;
@@ -62,7 +62,7 @@ grid-template-areas:
 }
 .mytxt{
   color: blue;
-  font-size: 30px;
+  font-size: 24px;
   padding-left: 5%;
   padding-right: 5%;
 }
@@ -88,6 +88,7 @@ grid-template-areas:
   padding: 40px;
   padding-top:10%;
   padding-bottom:5%;
+  height: 100px
 }
 
 #tbl{
@@ -99,52 +100,55 @@ color: blue;
 #icon1{
   margin-left: 45px;
 }
-@media only screen and (min-width: 800px) and (max-width: 900px){
-  #img2{
-    height: 42%;
-    width: 63%;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  #img3{
-    height: 42%;
-    width: 70%;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-  }
+
+.popup{
+  background-color: #ffffff;
+  width: 40%;
+  padding: 10px 10px;
+  position: absolute;
+  transform: translate(-50%,-50%);
+  left:50%;
+  top: 50%;
+  border-radius: 8px;
+  display: none;
 }
-@media only screen and (min-width: 680px) and (max-width: 800px){
-  #img2{
-    height: 56%;
-    width: 90%;
 
-  }
-  #img3{
-    height: 56%;
-    width: 90%;
+.popup #close{
+  display: block;
+  margin-left: 10px;
+  background-color: red;
+  font-size: 30px;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  outline: none;
+  cursor: pointer;
+}
 
-  }
+.popup .p1{
+  font-size: 30px;
   
-  #cards{
-
-    margin: auto;
-    width: 100px;
-    padding-left: 10px;
-    padding-top:10%;
-    padding-bottom:5%;
-  }
-  #tbl{
-    font-size: 20px;
-    }
-    body{
-
-      grid-template-columns: 120px 1fr;
-
-      }
+  margin: 0 0;
 }
-@media only screen and (min-width: 230px) and (max-width: 1000px){
+
+.popup .p2{
+  font-size: 20px;
+  }
+
+.popup .p3{
+  display: block;
+  font-size: 20px;
+  height: auto;
+  margin-left: 20%;
+
+  }
+
+.popup #close{
+  display: block;
+  margin-left: 45%;
+}
+
+@media only screen and (min-width: 200px) and (max-width: 1000px){
   .header {
     display: none;
   }
@@ -201,13 +205,13 @@ body {
 /* off-screen-menu */
 .off-screen-menu {
   background-color:  black;
-  height: 60vh;
+  height: 50vh;
   min-height: 300px;
   max-height:420px;
   width: 100%;
   max-width: 200px;
   position: fixed;
-  top: 15px;
+  top: 0;
   right: -450px;
   display: flex;
   flex-direction: column;
@@ -318,15 +322,143 @@ nav {
       color: white;
       margin: auto;
       margin-right:0%;
-      font-size: 16px;
+      font-size: 20px;
   }
+  
+.popup .p3{
+  display: block;
+  font-size: 14px;
+  height: auto;
+  width: 80%;
+  margin-left: 20px;
+  }
+
+.popup #close{
+  display:block;
+  margin-left: 45%;
 }
-@media only screen and (max-width: 230px){
+
+}
+@media only screen and (min-width: 200px) and (max-width: 300px){
+  #small{
+    color: white;
+    margin: auto;
+    margin-right:0%;
+    font-size: 14px;
+}
+.mytxt{
+  color: blue;
+  font-size: 18px;
+  padding-left: 1%;
+  padding-right: 1%;
+}
+.popup{
+  background-color: #ffffff;
+  width: 200px;
+  padding: 30px 40px;
+  position: absolute;
+  transform: translate(-50%,-50%);
+  left:50%;
+  top: 50%;
+  border-radius: 8px;
+  display: none;
+}
+
+.popup button{
+  display: block;
+  margin: 0 0 0 auto;
+  background-color: red;
+  font-size: 30px;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  outline: none;
+  cursor: pointer;
+}
+
+.popup .p1{
+  font-size: 30px;
+  
+  margin: 0 0;
+}
+
+.popup .p2{
+  font-size: 20px;
+}
+}
+.popup .p3{
+  display: block;
+  font-size: 14px;
+  height: auto;
+  width: 80%;
+  margin-left: 20px;
+  }
+
+.popup #close{
+  display:block;
+  margin-left: 45%;
+}
+
+
+
+
+
+@media only screen and (min-width: 300px) and (max-width: 500px){
+.popup{
+  background-color: #ffffff;
+  width: 90%;
+  padding: 30px 40px;
+  position: absolute;
+  transform: translate(-50%,-50%);
+  left:50%;
+  top: 50%;
+  border-radius: 8px;
+  display: none;
+}
+
+.popup button{
+  display: block;
+  margin: 0 0 0 auto;
+  background-color: red;
+  font-size: 30px;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  outline: none;
+  cursor: pointer;
+}
+
+.popup .p1{
+  font-size: 30px;
+  
+  margin: 0 0;
+}
+
+.popup .p2{
+  font-size: 20px;
+  
+
+}
+
+.popup .p3{
+  display: inline-block;
+  font-size: 14px;
+  height: auto;
+
+  }
+
+.popup #close{
+  display: inline-block;
+  margin-left: 10px;
+}
+
+}
+
+
+
+@media only screen and (max-width: 200px){
   body{
     display: none;
   }
-#icon1{
-  margin-left: 1000px;
-}
 }
 
